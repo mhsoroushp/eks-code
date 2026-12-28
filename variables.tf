@@ -7,7 +7,7 @@ variable "aws_region" {
 variable "project_name" {
   description = "Project name used as a prefix for all resources"
   type        = string
-  default     = "raham"
+  default     = "hadi"
 }
 
 # ───────────────────────────────
@@ -76,7 +76,7 @@ variable "private_subnet_cidrs" {
 variable "cluster_name" {
   description = "Name of the EKS cluster"
   type        = string
-  default     = "raham-cluster"
+  default     = "hadi-cluster"
 }
 
 variable "cluster_version" {
@@ -91,7 +91,7 @@ variable "cluster_version" {
 variable "nodegroup_name" {
   description = "Name of the EKS managed nodegroup"
   type        = string
-  default     = "raham-cluster-ng-1"
+  default     = "hadi-cluster-ng-1"
 }
 
 variable "node_instance_types" {

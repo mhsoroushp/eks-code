@@ -21,11 +21,11 @@ public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24"]
 private_subnet_cidrs = ["10.0.101.0/24", "10.0.102.0/24"]
 
 # EKS Cluster
-cluster_name    = "raham-cluster-1"
+cluster_name    = "hadi-cluster-1"
 cluster_version = "1.35"
 
 # EKS Managed Nodegroup
-nodegroup_name      = "raham-cluster-ng-1"
+nodegroup_name      = "hadi-cluster-ng-1"
 node_instance_types = ["m7i-flex.large"] # t3.micro is too small for EKS worker nodes
 node_volume_size    = 20
 node_desired_size   = 1
