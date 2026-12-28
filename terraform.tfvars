@@ -8,7 +8,7 @@ aws_region   = "us-east-1"
 project_name = "hadi-project"
 
 # Bastion / Admin host — Ubuntu, m7i-flex.large, 30 GB EBS (as requested)
-bastion_ami_id           = "ami-095f155a67469a548" # Ubuntu 22.04 LTS - ap-southeast-1
+bastion_ami_id           = "ami-0e72706534bb166e3" # Ubuntu 22.04 LTS - ap-southeast-1
 bastion_instance_type    = "m7i-flex.large"
 bastion_root_volume_size = 30
 key_pair_name            = "myekskp"   # must already exist in your AWS account
