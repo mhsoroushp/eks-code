@@ -16,9 +16,9 @@ ssh_allowed_cidr         = "0.0.0.0/0" # restrict to your IP in production, e.g.
 
 # Networking
 vpc_cidr             = "10.0.0.0/16"
-azs                  = ["ap-southeast-1a", "ap-southeast-1b", "ap-southeast-1c"]
-public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24", "10.0.3.0/24"]
-private_subnet_cidrs = ["10.0.101.0/24", "10.0.102.0/24", "10.0.103.0/24"]
+azs                  = ["us-east-1a", "us-east-1b"]
+public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs = ["10.0.101.0/24", "10.0.102.0/24"]
 
 # EKS Cluster
 cluster_name    = "raham-cluster-1"
