@@ -15,6 +15,14 @@ terraform {
       version = "~> 2.3"
     }
   }
+
+  backend "s3" {
+    bucket         = "terraform-state-1795533974"
+    key            = "eks-code-prod/prod/terraform.tfstate"
+    region         = "eu-central-2"
+    use_lockfile  = "true"
+    encrypt        = true
+  }
 }
 
 provider "aws" {
