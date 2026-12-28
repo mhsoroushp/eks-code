@@ -4,8 +4,8 @@
 # Defaults below match your original eksctl script as closely as possible.
 # ───────────────────────────────────────────────
 
-aws_region   = "ap-southeast-1"
-project_name = "raham"
+aws_region   = "us-east-1"
+project_name = "hadi-project"
 
 # Bastion / Admin host — Ubuntu, m7i-flex.large, 30 GB EBS (as requested)
 bastion_ami_id           = "ami-095f155a67469a548" # Ubuntu 22.04 LTS - ap-southeast-1
