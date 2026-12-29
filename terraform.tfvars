@@ -30,4 +30,4 @@ node_instance_types = ["m7i-flex.large"] # t3.micro is too small for EKS worker 
 node_volume_size    = 20
 node_desired_size   = 1
 node_min_size       = 1
-node_max_size       = 1
+node_max_size       = 2
